@@ -11,3 +11,6 @@
 * 31 December 2021 - Software Design Description (In Progress)
 * 7 January 2021 - Project Report / Project Tracking Form
 * 24-25 January 2021 - Presentation
+
+# 2nd Semester Work Plan
+
