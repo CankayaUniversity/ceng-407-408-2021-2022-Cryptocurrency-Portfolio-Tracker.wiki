@@ -15,7 +15,7 @@ Cryptocurrency technology is one of the most exciting technologies of today’s 
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Project-Work-Plan)
 
-Literature Review
+[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Literature-Review)
 
 Software Requirements Specifications
 
