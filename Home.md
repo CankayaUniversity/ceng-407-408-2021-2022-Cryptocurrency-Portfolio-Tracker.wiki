@@ -2,11 +2,12 @@
 
 ## **Team Members**
 
-Sanberk Zülfikar
-Buğra Ünaltay
-Atilla Alperen İmamoğlu
-Dorukhan Tanrıverdi
-Mustafa Mert Yavaş
+* Sanberk Zülfikar
+* Buğra Ünaltay
+* Atilla Alperen İmamoğlu
+* Dorukhan Tanrıverdi
+* Mustafa Mert Yavaş
+
 
 Project Work Plan
 
