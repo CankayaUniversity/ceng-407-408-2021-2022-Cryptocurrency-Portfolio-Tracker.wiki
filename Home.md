@@ -1,4 +1,4 @@
-**# Welcome to our Cryptocurrency Portfolio Tracker Project!**
+# **Welcome to our Cryptocurrency Portfolio Tracker Project!**
 
 ## **Team Members**
 
