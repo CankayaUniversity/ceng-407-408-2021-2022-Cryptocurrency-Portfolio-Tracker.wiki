@@ -31,15 +31,15 @@ The purpose of this application is to make it easier to follow the coins that ch
 
 Figure 1
 
-![](RackMultipart20220114-4-wekznb_html_e47c37898f0c1f3d.jpg)
+![Figure 2](https://i.ibb.co/02f0VWW/Hardware-Architecture.png)
 
 Figure 2
 
-![](RackMultipart20220114-4-wekznb_html_12458e1cac5c42ee.jpg)
+![Figure 3](https://i.ibb.co/jgFDtWj/User-Use-Case-Diagram.png)
 
 Figure 3
 
-![](RackMultipart20220114-4-wekznb_html_e0c3717a272cc093.jpg)
+![Figure 4](https://i.ibb.co/bsJ3jRR/Admin-Use-Case-Diagram.png)
 
 Figure 4
 
