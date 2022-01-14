@@ -25,5 +25,4 @@ Cryptocurrency technology is one of the most exciting technologies of today’s 
 
 [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Project-Webpage)
 
-407 Presentation
-
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Project-Report)
