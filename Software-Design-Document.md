@@ -27,7 +27,7 @@ The purpose of this application is to make it easier to follow the coins that ch
 
 **2.1. Architecture Design Approach**
 
-![](RackMultipart20220114-4-wekznb_html_203244cf21f6258c.jpg)
+![Figure 1](https://i.ibb.co/W274R6n/Software-Architecture.png)
 
 Figure 1
 
