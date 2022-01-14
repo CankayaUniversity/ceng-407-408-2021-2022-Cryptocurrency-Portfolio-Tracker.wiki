@@ -21,7 +21,7 @@ Cryptocurrency technology is one of the most exciting technologies of today’s 
 
 Test Plan / Download Test Plan
 
-Software Design Document
+[Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Software-Design-Document)
 
 [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Project-Webpage)
 
