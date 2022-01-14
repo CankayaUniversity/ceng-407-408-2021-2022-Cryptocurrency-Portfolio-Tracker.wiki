@@ -19,7 +19,7 @@ Cryptocurrency technology is one of the most exciting technologies of today’s 
 
 [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Software-Requirements-Specifications)
 
-[Project Tracking Forms](https://i.ibb.co/j4Rdwx4/Cam-Scanner-01-13-2022-14-11.jpg)
+[Project Tracking Form](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Project-Tracking-Form)
 
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Portfolio-Tracker/wiki/Software-Design-Document)
 
