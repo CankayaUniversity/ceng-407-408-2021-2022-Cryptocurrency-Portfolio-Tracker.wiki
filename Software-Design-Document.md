@@ -45,11 +45,11 @@ Figure 4
 
 ## **3. User Interface Design**
 
-![](RackMultipart20220114-4-wekznb_html_3e904f9b8df64ce9.jpg)
+![Figure 5: Login Page](https://i.ibb.co/Jrtb1Jh/Screen-Shot-2022-01-13-at-13-41-50.png)
 
 Figure 5: Login Page
 
-![](RackMultipart20220114-4-wekznb_html_caa841342107f87c.jpg)
+![Figure 6: Coin Prices List Page](https://i.ibb.co/x3v308Z/Screen-Shot-2022-01-13-at-13-41-58.png)
 
 Figure 6: Coin Prices List Page
 
